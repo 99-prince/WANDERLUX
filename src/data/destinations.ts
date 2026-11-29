@@ -1,6 +1,3 @@
-// DEMO CONTENT — structured so a backend can supply the same shapes later.
-// Coordinates are approximate and unverified. Hours, fees, ratings are intentionally left unfilled.
-
 export type Level = 'country' | 'state' | 'city' | 'place'
 export type Interest = 'history' | 'photography' | 'adventure' | 'food' | 'nature' | 'culture' | 'shopping'
 export type Kind = 'Fort' | 'Palace' | 'Museum' | 'Monument' | 'Water' | 'Observatory'
@@ -26,7 +23,7 @@ export interface Node {
   description: string
   image: string
   tags: string[]
-  coords: [number, number] // [lat, lng]
+  coords: [number, number]
   popularity: number
   relevance: number
   rating: number | null

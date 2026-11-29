@@ -63,7 +63,6 @@ export default function MapView({ places, selectedId, onSelect, route, satellite
     if (!m || !places.length) return
     const b = L.latLngBounds(places.map((p) => p.coords))
     m.fitBounds(b, { padding: [60, 60], maxZoom: 14, animate: true })
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [places.map((p) => p.id).join(',')])
 
   useEffect(() => {
@@ -71,7 +70,6 @@ export default function MapView({ places, selectedId, onSelect, route, satellite
     if (!m || !selectedId) return
     const p = places.find((x) => x.id === selectedId)
     if (p) m.flyTo(p.coords, Math.max(m.getZoom(), 13), { duration: 0.9 })
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedId])
 
   useEffect(() => {

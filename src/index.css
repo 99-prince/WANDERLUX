@@ -71,7 +71,6 @@ button { cursor: pointer; }
   .badge { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.22rem 0.55rem; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
 }
 
-/* Motion */
 @keyframes kenburns { from { transform: scale(1.08) translate3d(0, 0, 0); } to { transform: scale(1.22) translate3d(-1.5%, -1%, 0); } }
 @keyframes floaty { 0%, 100% { transform: translate3d(0, 0, 0); opacity: 0; } 15% { opacity: .8; } 100% { transform: translate3d(30px, -220px, 0); opacity: 0; } }
 @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
@@ -103,7 +102,6 @@ button { cursor: pointer; }
   .particle { display: none; }
 }
 
-/* Leaflet theming */
 .leaflet-container { background: #0a1120; font-family: var(--font-sans); }
 .leaflet-control-zoom { border: none !important; display: flex; flex-direction: column; gap: 6px; }
 .leaflet-control-zoom a { background: rgba(10, 17, 32, 0.65) !important; backdrop-filter: blur(14px); color: var(--color-ivory) !important; border: 1px solid rgba(244, 236, 220, .18) !important; border-radius: 12px !important; width: 38px !important; height: 38px !important; line-height: 36px !important; }
